@@ -53,4 +53,4 @@ Business Intelligence
 This project transforms telecom customer data into meaningful business insights, helping organizations understand churn behavior, improve customer retention strategies, and make informed business decisions.
 
 Screenshots / Demos
-Dashboard Looks Like
+Dashboard Looks Like https://github.com/mohammedraihaan0707-07/Customer-Churn-Analytics/blob/main/Churn%20Analytics%20Performance%20Dashboard.png
